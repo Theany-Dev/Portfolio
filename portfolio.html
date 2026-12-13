@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo+Black&family=BBH+Bogle&family=Battambang:wght@100;300;400;700;900&family=Google+Sans+Flex&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Lobster&family=Mogra&family=Playwrite+AU+SA:wght@100..400&family=Roboto+Slab:wght@100..900&display=swap");
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        text-decoration: none;
+        scroll-behavior: smooth;
+        scroll-margin-top: 100px;
+      }
+      body {
+        background-color: rgb(243, 243, 243);
+        overflow: hidden scroll;
+      }
+      .navbar {
+        /* width: 100%; */
+        background-color: rgb(255, 255, 255);
+        border: 1px solid rgb(255, 202, 245);
+        text-align: center;
+        position: sticky;
+        top: 0px;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 12px 24px;
+        position: flex;
+      }
+      .navbar div {
+        background: transparent;
+        position: fixed;
+        top: 20px;
+        left: 160px;
+      }
+      .navbar a {
+        background: transparent;
+        color: rgb(59, 59, 59);
+        margin-inline: 20px;
+        position: relative;
+        left: 90px;
+      }
+      .navbar button {
+        position: relative;
+        left: 350px;
+      }
+      .icon-btn {
+        width: 36px;
+        height: 36px;
+        background: transparent;
+        font-size: 18px;
+        border: 1px solid none;
+        border-radius: 8px;
+        color: black;
+        margin-inline: 5px;
+      }
+      .me {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        margin: ​ auto;
+        position: relative;
+        left: 100px;
+        gap: 72px;
+        padding: 200px;
+        z-index: -1;
+        padding-bottom: 420px;
+        padding-top: 260px;
+      }
+      .title {
+        margin: 0 0 12px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.1;
+      }
+      .role {
+        color: rgb(75, 75, 75);
+        margin: 0 0 12px;
+        font-family: "Lobster", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 25px;
+        margin: 30px auto;
+      }
+      .tagline {
+        color: rgb(75, 75, 75);
+        margin: 0 0 12px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.1;
+        font-size: 25px;
+        margin: 30px auto;
+      }
+      .socail-link a {
+        width: 40px;
+        height: 40px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        background: #ffffff;
+        color: #4b5563;
+        text-decoration: none;
+        line-height: 0;
+        background: transparent;
+        margin-inline: auto 10px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+      }
+      .Theany {
+        width: 400px;
+        margin: auto;
+        position: relative;
+        top: 10px;
+        border-radius: 32px;
+        box-shadow:
+          rgb(255, 255, 255) 0px 1px 4px,
+          rgb(255, 255, 255) 0px 0px 0px 3px;
+        align-items: center;
+        /* z-index: 0; */
+        border-radius: 2rem;
+        padding: 5px;
+        box-shadow: 0 0 5px 0 purple;
+      }
+      .Theany1 {
+        width: 100%;
+        height: 100px;
+        left: 300px;
+      }
+      .section2 {
+        width: 1905px;
+        height: 827px;
+      }
+      .about {
+        margin: 20px 10px;
+        position: relative;
+        left: 270px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        line-height: 1.1;
+      }
+      .Ny {
+        width: 614px;
+        height: 218px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        line-height: 1.1;
+        border-radius: 16px;
+        z-index: -1;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+      }
+      .Ny1 {
+        background-color: white;
+        position: absolute;
+        left: 280px;
+      }
+      .Ny2 {
+        background-color: white;
+        position: absolute;
+        right: 292px;
+      }
+      .Ny3 {
+        width: 614px;
+        height: 118px;
+        background-color: white;
+        position: absolute;
+        margin-top: 300px;
+        left: 280px;
+      }
+      .Ny4 {
+        width: 614px;
+        height: 118px;
+        background-color: white;
+        position: absolute;
+        margin-top: 300px;
+        right: 292px;
+      }
+      .section3 {
+        width: 1905px;
+        height: 827px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        line-height: 1.1;
+      }
+      .skills-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        position: absolute;
+        right: 230px;
+        left: 280px;
+      }
+      .skill-card {
+        background-color: #ffffff;
+        border-radius: 16px;
+        padding: 24px 24px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+      }
+      .card-title {
+        font-size: 0.85rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #64748b;
+        margin-bottom: 16px;
+      }
+      .tags-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .tag {
+        background-color: #e6eaef;
+        color: #334155;
+        font-size: 0.8rem;
+        font-weight: 500;
+        padding: 6px 12px;
+        border-radius: 16px;
+        border: 1px solid #dce2e8;
+      }
+      .tag:hover {
+        background-color: #dce2e8;
+      }
+      .section4 {
+        width: 1905px;
+        height: 827px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        line-height: 1.1;
+      }
+      .pro1 {
+        width: 300px;
+        margin: 3rem auto;
+        position: relative;
+        bottom: 20px;
+        right: 520px;
+        border-radius: 2rem;
+        padding: 1rem;
+        box-shadow: 0 0 5px 0 rgb(238, 173, 238);
+        border: 1px solid #e2e8f0;
+      }
+      .pro1 img {
+        width: 100%;
+        border-radius: 1rem 1rem;
+      }
+      .pro1 h3 {
+        position: relative;
+        left: 0px;
+        margin-block: 1rem;
+      }
+      .pro1 p {
+        color: rgb(75, 75, 75);
+        margin: 0 0 12px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.3;
+        font-size: 16px;
+        margin: 30px auto;
+        text-align: justify;
+        margin-top: auto;
+      }
+      .pro1 button {
+        border: none;
+        padding: 10px;
+        background-color: purple;
+        color: aliceblue;
+        position: relative;
+        margin: 0 0 12px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.3;
+        font-size: 12px;
+        margin: auto;
+        text-align: justify;
+        margin-top: 16px;
+        cursor: pointer;
+        border-radius: 2rem;
+      }
+      .pro2 {
+        width: 300px;
+        margin: 3rem auto;
+        position: relative;
+        bottom: 635px;
+        right: 150px;
+        border-radius: 2rem;
+        padding: 1rem;
+        box-shadow: 0 0 5px 0 rgb(238, 173, 238);
+        border: 1px solid #e2e8f0;
+      }
+      .pro2 img {
+        width: 100%;
+        height: 290px;
+        border-radius: 1rem 1rem;
+      }
+      .pro2 h3 {
+        position: relative;
+        left: 0px;
+        margin-block: 1rem;
+      }
+      .pro2 p {
+        color: rgb(75, 75, 75);
+        margin: 0 0 12px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.3;
+        font-size: 16px;
+        margin: 30px auto;
+        text-align: justify;
+        margin-top: auto;
+      }
+      .pro2 button {
+        border: none;
+        padding: 10px;
+        background-color: purple;
+        color: aliceblue;
+        margin: 0 0 12px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.3;
+        font-size: 12px;
+        margin: auto;
+        text-align: justify;
+        margin-top: 16px;
+        cursor: pointer;
+        border-radius: 2rem;
+      }
+      .pro3 {
+        width: 300px;
+        margin: 3rem auto;
+        position: relative;
+        bottom: 1254px;
+        left: 230px;
+        border-radius: 2rem;
+        padding: 1rem;
+        box-shadow: 0 0 5px 0 rgb(238, 173, 238);
+        border: 1px solid #e2e8f0;
+      }
+      .pro3 img {
+        width: 100%;
+        height: 290px;
+        border-radius: 1rem 1rem;
+      }
+      .pro3 h3 {
+        position: relative;
+        left: 0px;
+        margin-block: 1rem;
+      }
+      .pro3 p {
+        color: rgb(75, 75, 75);
+        margin: 0 0 12px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.3;
+        font-size: 16px;
+        margin: 30px auto;
+        text-align: justify;
+        margin-top: auto;
+      }
+      .pro3 button {
+        border: none;
+        padding: 10px;
+        background-color: purple;
+        color: aliceblue;
+        margin: 0 0 12px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.3;
+        font-size: 12px;
+        margin: auto;
+        text-align: justify;
+        margin-top: 16px;
+        cursor: pointer;
+        border-radius: 2rem;
+      }
+      .pro4 {
+        width: 300px;
+        margin: 3rem auto;
+        position: absolute;
+        top: 2875px;
+        left: 1300px;
+        margin-bottom: 100px;
+        right: 100px;
+        border-radius: 2rem;
+        padding: 1rem;
+        box-shadow: 0 0 5px 0 rgb(238, 173, 238);
+        border: 1px solid #e2e8f0;
+      }
+      .pro4 img {
+        width: 100%;
+        height: 290px;
+        border-radius: 1rem 1rem;
+      }
+      .pro4 h3 {
+        position: relative;
+        left: 0px;
+        margin-block: 1rem;
+      }
+      .pro4 p {
+        color: rgb(75, 75, 75);
+        margin: 0 0 12px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.3;
+        font-size: 16px;
+        margin: 30px auto;
+        text-align: justify;
+        margin-top: auto;
+      }
+      .pro4 button {
+        border: none;
+        padding: 10px;
+        background-color: purple;
+        color: aliceblue;
+        margin: 0 0 12px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.3;
+        font-size: 12px;
+        margin: auto;
+        text-align: justify;
+        margin-top: 16px;
+        cursor: pointer;
+        border-radius: 2rem;
+      }
+      .section5 {
+        width: 1905px;
+        height: 827px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        line-height: 1.1;
+      }
+      .education-card1 {
+        background-color: #ffffff;
+        border: 1px solid #d5dbe1;
+        border-radius: 24px;
+        position: absolute;
+        left: 1000px;
+        width: 700px;
+        padding: 28px 30px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+      }
+      .date1 {
+        display: inline-block;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        font-weight: 600;
+        color: #f96b11;
+        background-color: #fff6ec;
+        border: 1px solid #f8d2aa;
+        border-radius: 5px;
+        padding: 5px 12px;
+        margin-bottom: 18px;
+      }
+      .title1 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #0f172a;
+        margin-bottom: 16px;
+      }
+      .university-name1 {
+        font-size: 15px;
+        font-weight: 400;
+        color: #6b7280;
+        margin-bottom: 12px;
+      }
+      .education-card3 {
+        background-color: #ffffff;
+        border: 1px solid #d5dbe1;
+        border-radius: 24px;
+        position: absolute;
+        top: 3960px;
+        left: 270px;
+        width: 700px;
+        padding: 28px 30px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+      }
+      .date3 {
+        display: inline-block;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        font-weight: 600;
+        color: #f96b11;
+        background-color: #fff6ec;
+        border: 1px solid #f8d2aa;
+        border-radius: 5px;
+        padding: 5px 12px;
+        margin-bottom: 18px;
+      }
+      .title3 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #0f172a;
+        margin-bottom: 16px;
+      }
+      .university-name3 {
+        font-size: 15px;
+        font-weight: 400;
+        color: #6b7280;
+        margin-bottom: 12px;
+      }
+      .education-card2 {
+        background-color: #ffffff;
+        border: 1px solid #d5dbe1;
+        border-radius: 24px;
+        position: absolute;
+        left: 270px;
+        width: 700px;
+        padding: 28px 30px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+      }
+      .date2 {
+        display: inline-block;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        font-weight: 600;
+        color: #f96b11;
+        background-color: #fff6ec;
+        border: 1px solid #f8d2aa;
+        border-radius: 5px;
+        padding: 5px 12px;
+        margin-bottom: 18px;
+      }
+      .title2 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #0f172a;
+        margin-bottom: 16px;
+      }
+      .university-name2 {
+        font-size: 15px;
+        font-weight: 400;
+        color: #6b7280;
+        margin-bottom: 12px;
+      }
+      .section6 {
+        width: 1905px;
+        height: 827px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        line-height: 1.1;
+      }
+      .video {
+        position: absolute;
+        left: 280px;
+        z-index: -1;
+      }
+      .video1 {
+        position: absolute;
+        left: 1000px;
+        z-index: -1;
+      }
+      .section7 {
+        width: 1905px;
+        height: 827px;
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        line-height: 1.1;
+      }
+      .form-card10 {
+        width: 500px;
+        background: #ffffff;
+        position: absolute;
+        /* margin-bottom: 300px; */
+        top: 340rem;
+        margin-left: 1100px;
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+      }
+      row-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .field10 {
+        margin-bottom: 14px;
+      }
+      .label10 {
+        display: block;
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: #374151;
+        margin-bottom: 6px;
+      }
+      .input10,
+      .textarea10 {
+        width: 100%;
+        background: #f3f4f6;
+        border: 1px solid #e5e7eb;
+        border-radius: 6px;
+        padding: 10px 12px;
+        font-size: 0.9rem;
+        color: #111827;
+      }
+      .textarea10 {
+        min-height: 115px;
+        resize: vertical;
+      }
+      .button10 {
+        width: 100%;
+        margin-top: 4px;
+        padding: 12px 16px;
+        background: purple;
+        color: #ffffff;
+        border: none;
+        border-radius: 6px;
+        font-size: 0.92rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .contact-container {
+      max-width: 520px;
+      width: 100%;
+      position: relative;
+      left: 280px;
+      }
+      .intro-text {
+      font-size: 1.15rem;
+      line-height: 1.6;
+      color: #6e7681;
+      margin-bottom: 36px;
+      font-weight: 400;
+      }
+      .contact-group {
+      margin-bottom: 28px;
+      }
+      .contact-group:last-child {
+      margin-bottom: 0;
+      }
+      .contact-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #6e7681;
+      margin-bottom: 8px;
+    }
+    .contact-link {
+      display: inline-block;
+      font-size: 1.05rem;
+      font-weight: 600;
+      transition: opacity 0.2s ease;
+    }
+    .contact-link:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+    </style>
+  </head>
+  <body>
+    <div class="navbar">
+      <div>
+        <a href="#">THORN RATHSOTHEANY</a>
+      </div>
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#Education">Education</a>
+      <a href="#music">Music</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="icon-btn">⚙</button>
+      <button type="button" class="icon-btn">☀</button>
+    </div>
+    <section class="me">
+      <div class="text">
+        <h1 class="title">
+          Hi, I'm <span style="color: purple">THORN RATHSOTHEANY</span>
+        </h1>
+        <p class="role">Full-Stack Developer</p>
+        <p class="tagline">I'm the one who can fly without any components.</p>
+
+        <div class="socail-link">
+          <!-- Facebook -->
+          <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Facebook"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M24 12c0-6.627-5.373-12-12-12S0 5.373 0 12c0 5.99 4.388 10.954 10.125 11.854V15.47H7.078V12h3.047V9.356c0-3.007 1.792-4.668 4.533-4.668 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874V12h3.328l-.532 3.47h-2.796v8.385C19.612 22.954 24 17.99 24 12Z"
+              />
+            </svg>
+          </a>
+
+          <!-- Git_Hub -->
+          <a
+            href="https://github.com"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"
+              />
+            </svg>
+          </a>
+          <!-- Telegram -->
+          <a
+            href="https://web.telegram.org/k/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Telegram"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M21.5 4.2 2.8 11.4c-1.3.5-1.3 1.2-.2 1.6l4.8 1.5 11.1-7c.5-.3 1-.1.6.2l-9 8.1-.3 4.9c.5 0 .7-.2 1-.5l2.4-2.3 5 3.7c.9.5 1.6.2 1.8-.8l3.2-15c.3-1.3-.5-1.9-1.7-1.4Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="profile">
+        <img
+          src="../Portfolio/picture/profile1.jpg"
+          alt="THORN RATHSOTHEANY"
+          class="Theany"
+        />
+      </div>
+    </section>
+    <section id="about" class="section2">
+      <h1 id="about" class="about" style="z-index: -1">About</h1>
+      <div class="Ny Ny1">
+        <h3 style="margin: 20px 20px">
+          <span style="color: rebeccapurple">01</span> Introduction
+        </h3>
+        <p style="margin: 20px 20px; line-height: 1.6; text-align: justify">
+          Hey, let me introduce myself — I'm Thorn Rathsotheany. In 2026 I'm 19
+          years old, and I was born in Bantaymeanchey, Cambodia.
+        </p>
+      </div>
+      <div class="Ny Ny2">
+        <h3 style="margin: 20px 20px">
+          <span style="color: rebeccapurple">02</span> Background
+        </h3>
+        <p style="margin: 20px 20px; line-height: 1.6; text-align: justify">
+          It's a funny story how I ended up in computer science. After passing
+          my BacII exam, I planned to study civil engineering at ITC — the #1
+          university in Cambodia. But that school is expensive. Then the funny
+          part: I won a scholarship at RUPP in IT — and that's how I became a CS
+          student.
+        </p>
+      </div>
+      <div class="Ny Ny3">
+        <h3 style="margin: 20px 20px">
+          <span style="color: rebeccapurple">03</span> Goals
+        </h3>
+        <p style="margin: 20px 20px; line-height: 1.6; text-align: justify">
+          Keep growing until the bank gives me a position.
+        </p>
+      </div>
+      <div class="Ny Ny4">
+        <h3 style="margin: 20px 20px">
+          <span style="color: rebeccapurple">04</span> What I Love to Build
+        </h3>
+        <p style="margin: 20px 20px; line-height: 1.6; text-align: justify">
+          Fun and useful tools.
+        </p>
+      </div>
+    </section>
+    <section id="skills" class="section3">
+      <h1 id="skills" class="about" style="z-index: -1">Skills</h1>
+      <div class="NyA6">
+        <h3 style="margin: 20px 20px">
+          <div class="skills-grid" style="z-index: -1">
+            <!-- Languages -->
+            <div class="skill-card">
+              <h3 class="card-title">LANGUAGES</h3>
+              <div class="tags-container">
+                <span class="tag">C / C++</span>
+                <span class="tag">PHP</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Java</span>
+              </div>
+            </div>
+
+            <!-- Frontend -->
+            <div class="skill-card">
+              <h3 class="card-title">FRONTEND</h3>
+              <div class="tags-container">
+                <span class="tag">HTML5 &amp; CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Vue</span>
+                <span class="tag">React</span>
+                <span class="tag">Bootstrap</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">jQuery</span>
+              </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="skill-card">
+              <h3 class="card-title">BACKEND</h3>
+              <div class="tags-container">
+                <span class="tag">PHP</span>
+                <span class="tag">Laravel</span>
+              </div>
+            </div>
+
+            <!-- Database -->
+            <div class="skill-card">
+              <h3 class="card-title">DATABASE</h3>
+              <div class="tags-container">
+                <span class="tag">MySQL</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+            </div>
+
+            <!-- Tools -->
+            <div class="skill-card">
+              <h3 class="card-title">TOOLS</h3>
+              <div class="tags-container">
+                <span class="tag">Git & GitHub</span>
+                <span class="tag">VS Code</span>
+                <span class="tag">Vercel</span>
+                <span class="tag">XAMPP / Laragon</span>
+              </div>
+            </div>
+
+            <!-- Currently Learning -->
+            <div class="skill-card">
+              <h3 class="card-title">CURRENTLY LEARNING</h3>
+              <div class="tags-container">
+                <span class="tag">React</span>
+                <span class="tag">Vue</span>
+                <span class="tag">Laravel</span>
+                <span class="tag">Spring</span>
+              </div>
+            </div>
+          </div>
+        </h3>
+      </div>
+    </section>
+    <section id="projects" class="section4">
+      <h1 id="projects" class="about" style="z-index: -1">Projects</h1>
+      <div style="z-index: -1" class="pro1">
+        <img
+          src="https://i.pinimg.com/736x/16/c3/0a/16c30a9e7fdad9e793afe8517742f16c.jpg"
+          alt=""
+        />
+        <h3>Coffee Shop Website</h3>
+        <p>
+          Responsive coffee shop website with a modern storefront showcase and
+          categorized drink & snack menus.
+        </p>
+        <div class="tags-container">
+          <span class="tag">C / C++</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Java</span>
+        </div>
+        <button>
+          <a
+            href="https://www.youtube.com/watch?v=2hLHGl5oznk&list=RD2hLHGl5oznk&start_radio=1"
+            style="color: white"
+            >Live Demo</a
+          >
+        </button>
+        <button>
+          <a
+            href="https://www.youtube.com/watch?v=2hLHGl5oznk&list=RD2hLHGl5oznk&start_radio=1"
+            style="color: white"
+            >Scoure</a
+          >
+        </button>
+      </div>
+      <div style="z-index: -1" class="pro2">
+        <img
+          src="https://i.pinimg.com/1200x/73/4d/17/734d17a75ad9d38dbb0f68d226eb6709.jpg"
+        />
+        <h3>MOBIVOLT Website</h3>
+        <p>
+          Responsive MOBIVOLT Website website with a modern storefront showcase
+          and categorized short & long menus.
+        </p>
+        <div class="tags-container">
+          <span class="tag">JavaScript</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Java</span>
+        </div>
+        <button>
+          <a
+            href="http://youtube.com/watch?v=qkCsrdUmnc8&list=RDMMqkCsrdUmnc8&start_radio=1"
+            style="color: white"
+            >Live Demo</a
+          >
+        </button>
+        <button>
+          <a
+            href="http://youtube.com/watch?v=qkCsrdUmnc8&list=RDMMqkCsrdUmnc8&start_radio=1"
+            style="color: white"
+            >Scoure</a
+          >
+        </button>
+      </div>
+      <div style="z-index: -1" class="pro3">
+        <img
+          src="https://i.pinimg.com/736x/1c/5d/a0/1c5da08fa8220986605c336650cfe11b.jpg"
+        />
+        <h3>ZARA Website</h3>
+        <p>
+          Responsive ZARA Website website with a modern storefront showcase and
+          categorized short & long menus.
+        </p>
+        <div class="tags-container">
+          <span class="tag">C / C++</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Java</span>
+        </div>
+        <button>
+          <a
+            href="https://www.youtube.com/watch?v=ZPLvPQO9KsQ&list=RDMMZPLvPQO9KsQ&start_radio=1"
+            style="color: white"
+            >Live Demo</a
+          >
+        </button>
+        <button>
+          <a
+            href="https://www.youtube.com/watch?v=ZPLvPQO9KsQ&list=RDMMZPLvPQO9KsQ&start_radio=1"
+            style="color: white"
+            >Scoure</a
+          >
+        </button>
+      </div>
+      <div style="z-index: -1" class="pro4">
+        <img
+          src="https://i.pinimg.com/736x/20/7b/c5/207bc5e5fcaa4efc4a2d447531c14eed.jpg"
+        />
+        <h3>MOTO Shop Website</h3>
+        <p>
+          Responsive MOTO Shop Website with a modern storefront showcase and
+          categorized short & long menus.
+        </p>
+        <div class="tags-container">
+          <span class="tag">Git & GitHub</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">Vercel</span>
+        </div>
+        <button>
+          <a
+            href="https://www.youtube.com/watch?v=ZPLvPQO9KsQ&list=RDMMZPLvPQO9KsQ&start_radio=1"
+            style="color: white"
+            >Live Demo</a
+          >
+        </button>
+        <button>
+          <a
+            href="https://www.youtube.com/watch?v=ZPLvPQO9KsQ&list=RDMMZPLvPQO9KsQ&start_radio=1"
+            style="color: white"
+            >Scoure</a
+          >
+        </button>
+      </div>
+    </section>
+    <section id="Education" class="section5">
+      <h1 id="Education" class="about" style="z-index: -1">Education</h1>
+      <div class="education-card2" style="z-index: -1">
+        <span class="date2">2014 - 2019</span>
+        <h3 class="title2">Primary School</h3>
+        <p class="university2">Thmar Pouk Primary School (BMC)</p>
+      </div>
+      <div class="education-card1" style="z-index: -1">
+        <span class="date1">2019 - 2025</span>
+        <h3 class="title1">Secondary School and High School</h3>
+        <p class="university1">
+          Thmar Pouk High School (BMC)
+          <span style="color: #f96b11">Bacll is Grade <b>B</b></span>
+        </p>
+      </div>
+      <div class="education-card3" style="z-index: -1">
+        <span class="date3">2025 - Now</span>
+        <h3 class="title3">B.Sc. Information Technology</h3>
+        <p class="university3">Royal University of Phnom Penh (RUPP)</p>
+      </div>
+    </section>
+    <section id="music" class="section6">
+      <h1 id="music" class="about" style="z-index: -1; margin-block: 50px">
+        Music
+      </h1>
+      <div class="video">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/qkCsrdUmnc8?si=jHRjuAAdIvrL4X0r"
+          title="YouTube video player"
+          frameborder="0"
+          allow="
+            accelerometer;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+            autoplay loop controls muted;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div class="video1">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/ny_nbvzVD5s?si=aOXcnMaLOrnrfl7K"
+          title="YouTube video player"
+          frameborder="0"
+          allow="
+            accelerometer;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+            autoplay loop controls muted;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+    <section id="contact" class="section7">
+      <h1 id="contact" class="about" style="z-index: -1">Contact</h1>
+      <div class="contact-container"">
+        <p class="intro-text">
+          Have a question, a project idea, or just want to say hi? My inbox is
+          always open.
+        </p>
+        <div class="contact-group">
+          <div class="contact-label">EMAIL</div>
+          <a
+            href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox"
+            class="contact-link"
+            target="_blank"
+            >sbmc38382@gmail.com</a
+          >
+        </div>
+        <div class="contact-group">
+          <div class="contact-label">GITHUB</div>
+          <a
+            href="https://github.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link"
+            >https://github.com/thorRathsotheany</a
+          >
+        </div>
+        <div class="contact-group">
+          <div class="contact-label">TELEGRAM</div>
+          <a
+            href="https://t.me/yanphayu"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link"
+            >https://t.me/Rathsotheany</a
+          >
+        </div>
+      </div>
+      <form class="form-card10">
+        <div class="row-2">
+          <div class="field10">
+            <label class="label10" for="name">Name</label>
+            <input
+              class="input10"
+              id="name"
+              type="text"
+              placeholder="Your name"
+              required
+            />
+          </div>
+          <div class="field10">
+            <label class="label10" for="email">Email</label>
+            <input
+              class="input10"
+              id="email"
+              type="email"
+              placeholder="Your email"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="field10">
+          <label class="label10" for="subject">Subject</label>
+          <input
+            class="input10"
+            id="subject"
+            type="text"
+            placeholder="What's this about?"
+          />
+        </div>
+
+        <div class="field10">
+          <label class="label10" for="message">Message</label>
+          <textarea
+            class="textarea10"
+            id="message"
+            placeholder="Write your message..."
+            required
+          ></textarea>
+        </div>
+        <button class="button10" type="submit">Send Message</button>
+      </form>
+    </section>
+  </body>
+</html>
